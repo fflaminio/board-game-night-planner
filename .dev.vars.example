@@ -1,0 +1,8 @@
+# Set these as secrets in Cloudflare, never in the code.
+# Organizer password: long, and not used elsewhere.
+ADMIN_PASSWORD=
+# Address that receives a message when a new player joins.
+ORGANIZER_EMAIL=
+# Google Apps Script web app that sends the emails (address ending with /exec) and its key.
+MAIL_URL=
+MAIL_KEY=

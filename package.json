@@ -1,0 +1,24 @@
+{
+  "name": "board-game-night-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Board game night planner: friends pick the dates and vote for the games",
+  "keywords": ["board-games", "game-night", "scheduling", "calendar", "voting", "cloudflare-workers"],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "deploy": "npx wrangler d1 migrations apply DB --remote && npx wrangler deploy",
+    "dev": "node dev/server.mjs",
+    "test": "node dev/test.mjs"
+  },
+  "cloudflare": {
+    "bindings": {
+      "DB": { "description": "Database for dates, players and votes. The tables are created automatically at the first deploy." },
+      "WALL_URL": { "description": "Address of your Board Game Wall, without a final slash." },
+      "ADMIN_PASSWORD": { "description": "Organizer password: long, and not used elsewhere." },
+      "ORGANIZER_EMAIL": { "description": "Address that receives a message when a new player joins." },
+      "MAIL_URL": { "description": "Address of your Google Apps Script web app, ending with `/exec` (README, step 2)." },
+      "MAIL_KEY": { "description": "Key shown by the `configura` function of the script (README, step 2)." }
+    }
+  }
+}

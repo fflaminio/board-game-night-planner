@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Grid</title>
+<meta name="description" content="Il calendario dei nostri incontri di gioco: di' quando ci sei e vota i giochi.">
+<meta property="og:title" content="Game Grid">
+<meta property="og:site_name" content="Game Grid">
+<meta name="twitter:title" content="Game Grid">
+<meta property="og:description" content="Il calendario dei nostri incontri di gioco: di' quando ci sei e vota i giochi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://your-site.workers.dev/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://your-site.workers.dev/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Game Grid: un anello azzurro con un punto arancione al centro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#04090f">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Saira:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="i-info" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v5" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="6.2" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-game" viewBox="0 0 20 20"><rect x="2.5" y="2.5" width="15" height="15" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><circle cx="6.8" cy="6.8" r="1.5"/><circle cx="13.2" cy="13.2" r="1.5"/><circle cx="10" cy="10" r="1.5"/></g></symbol>
+  <symbol id="i-yes" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="i-no" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="i-next" viewBox="0 0 20 20"><path d="M3 10h13M11 4.500l5.500 5.500-5.500 5.500" fill="none" stroke="currentColor" stroke-width="2.400"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 1.500a6 6 0 0 0-6 6c0 4.300 6 11 6 11s6-6.700 6-11a6 6 0 0 0-6-6zm0 8.300a2.300 2.300 0 1 1 0-4.600 2.300 2.300 0 0 1 0 4.600z" fill="currentColor"/></symbol>
+  <symbol id="i-star" viewBox="0 0 20 20"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.700l-5.100 2.800L6 11.800l-4.300-4 5.800-.7z" fill="currentColor"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 64 28"><path d="M8 20C10 9 24 5 38 6c9 .6 15 4 18 9l-6 5H20z" fill="currentColor"/><path d="M24 10c6-2.4 13-2.4 18 0l-3 4H26z" fill="#04090f"/><circle cx="14" cy="19" r="7.5" fill="#04090f" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="19" r="7.5" fill="#04090f" stroke="currentColor" stroke-width="3"/></symbol>
+</svg>
+<div id="app"></div>
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+<p id="toast" role="status"></p>
+<noscript>Per usare Game Grid serve JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

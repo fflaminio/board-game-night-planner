@@ -1,0 +1,16 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "game-grid",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-13",
+  // Lets this Worker read the public catalog of the Board Game Wall, another workers.dev site
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "vars": { "WALL_URL": "https://your-board-game-wall.workers.dev" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "game-grid-db", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+  ],
+  "observability": { "enabled": true }
+}

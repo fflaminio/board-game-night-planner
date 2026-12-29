@@ -1,0 +1,39 @@
+CREATE TABLE IF NOT EXISTS events (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  date TEXT NOT NULL,
+  start TEXT NOT NULL,
+  end TEXT NOT NULL,
+  title TEXT NOT NULL DEFAULT '',
+  published INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS events_date ON events (date);
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  name_key TEXT NOT NULL UNIQUE,
+  salt TEXT NOT NULL,
+  hash TEXT
+);
+CREATE TABLE IF NOT EXISTS attend (
+  event_id INTEGER NOT NULL,
+  user_id INTEGER NOT NULL,
+  going INTEGER NOT NULL,
+  PRIMARY KEY (event_id, user_id)
+);
+CREATE TABLE IF NOT EXISTS games (
+  id INTEGER PRIMARY KEY,
+  title TEXT NOT NULL,
+  thumb TEXT NOT NULL,
+  info TEXT NOT NULL DEFAULT ''
+);
+CREATE TABLE IF NOT EXISTS votes (
+  event_id INTEGER NOT NULL,
+  user_id INTEGER NOT NULL,
+  game_id INTEGER NOT NULL,
+  PRIMARY KEY (event_id, user_id, game_id)
+);
+CREATE TABLE IF NOT EXISTS attempts (
+  who TEXT NOT NULL,
+  at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS attempts_who ON attempts (who, at);
